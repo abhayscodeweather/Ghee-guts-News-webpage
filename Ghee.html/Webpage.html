@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ghee and Guts Preview</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="shell nav">
+        <a class="brand" href="#">
+          <span class="mark"><img src="/ghee-and-guts-logo.png" alt=""></span>
+          <span><strong style="font-size:22px">Ghee and Guts</strong><br><small style="color:var(--muted);font-weight:900;letter-spacing:.22em;text-transform:uppercase">Policy of your neighborhood</small></span>
+        </a>
+        <nav>
+          <a>Policy</a><a>Business</a><a>AI</a><a>Startups</a><a>Culture</a><a>Geopolitics</a>
+        </nav>
+        <div class="actions"><button class="icon" data-scroll="#ai-desk" aria-label="Search">⌕</button><button class="icon" data-scroll="#ai-desk" aria-label="AI Desk">✦</button><button class="btn" data-scroll="#cms">Upload</button></div>
+      </div>
+    </header>
+
+    <div class="ticker">
+      <div class="shell ticker-row"><span class="badge red">Breaking</span><strong>RBI policy watch: liquidity signals remain measured</strong><span>AI Radar: Indic-language model benchmarks rise</span><span>Founder Lens: climate SaaS funding revives</span></div>
+    </div>
+
+    <main class="shell">
+      <div class="hero">
+        <article class="lead">
+          <div class="photo"></div>
+          <div class="lead-copy">
+            <div>
+              <span class="badge">AI Radar</span>
+              <h1>India's public compute bet is becoming a policy instrument</h1>
+              <p class="dek">The next phase of digital public infrastructure may be less about apps and more about sovereign inference, datasets, and trust rails.</p>
+            </div>
+            <div class="cta"><button class="btn dark" data-open-article="india-ai-stack-public-compute">Read analysis →</button><button class="btn" data-scroll="#ai-desk">✦ Ask the AI desk</button></div>
+          </div>
+        </article>
+        <aside>
+          <div class="brief">
+            <span class="badge">Today in India</span>
+            <h3 style="font-size:28px;line-height:1.08">AI-curated briefing for policy, founders, markets and culture.</h3>
+            <p>India's public AI compute layer is being framed as infrastructure rather than subsidy.</p>
+            <p>Startups want predictable access, while policy teams want auditability and language coverage.</p>
+            <p>The question is whether compute can become shared capability without crowding out private capital.</p>
+          </div>
+          <div class="signals">
+            <div class="signal"><small>Policy intensity</small><b>High</b><span style="color:var(--saffron);font-weight:900">+12%</span></div>
+            <div class="signal"><small>AI adoption</small><b>Rising</b><span style="color:var(--saffron);font-weight:900">+18%</span></div>
+            <div class="signal"><small>Funding pulse</small><b>Selective</b><span style="color:var(--saffron);font-weight:900">+4%</span></div>
+            <div class="signal"><small>Bharat demand</small><b>Strong</b><span style="color:var(--saffron);font-weight:900">+9%</span></div>
+          </div>
+        </aside>
+      </div>
+
+      <section>
+        <span class="badge">Editorial grid</span>
+        <h2>Deep reads, fast signals</h2>
+        <div class="grid">
+          <article class="card interactive" data-open-article="founder-mode-second-india"><div class="story-img" style="background-image:url('https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80')"></div><span class="badge">Founder Lens</span><h3>Founder mode in India's second startup decade looks less glamorous</h3><p>Profitability, distribution depth and patient category creation beyond the top five cities.</p></article>
+          <article class="card interactive" data-open-article="bharat-consumption-new-map"><div class="story-img" style="background-image:url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80')"></div><span class="badge">Bharat Pulse</span><h3>The Bharat consumption map is being redrawn</h3><p>Rural and small-town markets are becoming media markets first and commerce markets second.</p></article>
+          <article class="card interactive" data-open-article="india-ai-stack-public-compute"><div class="story-img" style="background-image:url('https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=80')"></div><span class="badge">Global Pulse</span><h3>The Global South's minilateral moment is here</h3><p>India's diplomatic advantage may lie in small coalitions that solve practical problems.</p></article>
+        </div>
+      </section>
+
+      <section id="ai-desk">
+        <span class="badge">Ask the AI Desk</span>
+        <h2>Ask Gemini across the Ghee and Guts archive</h2>
+        <div class="workspace">
+          <div class="panel">
+            <form id="ask-form">
+              <label>Question
+                <textarea id="question" placeholder="Ask about policy, business, AI, startups, Bharat narratives or geopolitics">What should founders watch in India's public AI compute push?</textarea>
+              </label>
+              <button class="btn dark" type="submit">✦ Ask Gemini</button>
+            </form>
+          </div>
+          <div class="panel">
+            <h3 style="margin-top:0">AI Desk Answer</h3>
+            <div class="answer" id="ai-answer">Your answer will appear here with sources from uploaded articles.</div>
+            <p class="status" id="ai-sources"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="cms">
+        <span class="badge">Backend CMS</span>
+        <h2>Upload articles into the local newsroom backend</h2>
+        <div class="workspace">
+          <div class="panel">
+            <form id="article-form">
+              <label>Headline
+                <input id="article-title" placeholder="Example: Why municipal policy is India's next startup frontier" required>
+              </label>
+              <label>Desk
+                <select id="article-category">
+                  <option>Policy</option>
+                  <option>Business</option>
+                  <option>AI Radar</option>

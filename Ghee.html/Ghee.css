@@ -1,0 +1,100 @@
+:root {
+    --cream: #ffffff;
+    --paper: #f5f8fc;
+    --card: #ffffff;
+    --ink: #071a3a;
+    --navy: #071a3a;
+    --muted: #546276;
+    --line: #d7e0ec;
+    --saffron: #d97706;
+    --gold: #b6842c;
+    --red: #b42318;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Aptos, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  a { color: inherit; text-decoration: none; }
+  .shell { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid var(--line);
+    background: rgba(255, 255, 255, .92);
+    backdrop-filter: blur(18px);
+  }
+  .nav { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 900; }
+  .mark { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 7px; background: var(--navy); overflow: hidden; }
+  .mark img { width: 48px; height: 48px; object-fit: contain; }
+  .brand strong, h1, h2, h3 { font-family: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif; letter-spacing: 0; }
+  nav { display: flex; gap: 22px; font-size: 14px; font-weight: 700; color: var(--muted); }
+  .actions { display: flex; gap: 10px; }
+  .icon, .btn {
+    border: 1px solid var(--line);
+    background: transparent;
+    border-radius: 7px;
+    min-height: 40px;
+    padding: 0 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .btn.dark { background: var(--navy); color: var(--cream); border-color: var(--navy); }
+  .ticker { border-bottom: 1px solid var(--line); background: var(--card); overflow: hidden; }
+  .ticker-row { display: flex; align-items: center; gap: 18px; padding: 12px 24px; white-space: nowrap; }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid rgba(217,119,6,.3);
+    background: rgba(217,119,6,.1);
+    color: var(--saffron);
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+  }
+  .badge.red { color: var(--red); background: rgba(180,35,24,.1); border-color: rgba(180,35,24,.3); }
+  .hero { display: grid; grid-template-columns: 1.35fr .65fr; gap: 28px; padding: 36px 0; }
+  .lead {
+    display: grid;
+    grid-template-columns: .92fr 1.08fr;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--card);
+    box-shadow: 0 24px 80px rgba(7,26,58,.12);
+  }
+  .photo {
+    min-height: 420px;
+    background:
+      linear-gradient(rgba(7,26,58,.10), rgba(7,26,58,.10)),
+      url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80") center/cover;
+  }
+  .lead-copy { padding: 34px; display: flex; flex-direction: column; justify-content: space-between; }
+  h1 { margin: 20px 0 0; font-size: clamp(42px, 5vw, 72px); line-height: .96; }
+  .dek { color: var(--muted); font-size: 18px; line-height: 1.65; margin: 22px 0 0; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+  .brief { background: var(--navy); color: var(--cream); border-radius: 8px; padding: 24px; }
+  .brief p { color: rgba(248,241,228,.72); line-height: 1.6; border-left: 1px solid var(--gold); padding-left: 12px; }
+  .signals { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .signal, .card { border: 1px solid var(--line); border-radius: 8px; background: var(--card); padding: 20px; }
+  .signal small { color: var(--muted); text-transform: uppercase; letter-spacing: .13em; font-weight: 900; }
+  .signal b { display: block; margin-top: 12px; font-size: 22px; }
+  section { padding: 54px 0; border-top: 1px solid rgba(216,203,184,.55); }
+  h2 { margin: 14px 0 24px; font-size: clamp(34px, 4vw, 50px); line-height: 1.05; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .story-img {
+    height: 190px;
+    margin: -20px -20px 18px;
+    border-radius: 8px 8px 0 0;
+    background: center/cover;
+  }
